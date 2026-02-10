@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main3">
+<div class="main4">
+<h3> <i class="fa-solid fa-envelope"></i>support@invena.com</h3>
+
+<div class="dash"></div>
+<div class="main8">
+<h3><i class="fa-solid fa-alarm-clock"></i> Working: 8.00am - 5.00pm</h3>
+</div>
+</div>
+
+
+<div class="main5">
+<div class="main6">
+<ul>
+    <li>Company news</li>
+     <li>Faq</li>
+      <li>Contact</li>
+</ul>
+</div>
+<div class="dash1"></div>
+
+<div class="main7">
+<span><i class="fa-brands fa-facebook"></i></span>
+ <span><i class="fa-brands fa-twitter"></i></span>
+ <span><i class="fa-brands fa-instagram"></i></span>
+  <span><i class="fa-brands fa-linkedin"></i></span>
+</div>
+</div>
+</div>
+
+<div class="main">
+    <img src="./image/logo.jpeg">
+
+    <div class="main1">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Service</li>
+            <li>Project</li>
+            <li>Blog</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+
+    <div class="main2">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <button>Get Quote</button>
+        <i class="fa-solid fa-bars"></i>
+    </div>
+</div>
+
+<script>
+    var nav = document.querySelector(".main");
+
+    document.addEventListener("scroll", function () {
+
+        var scrollY = window.scrollY;
+
+        if (scrollY > 50) {
+            nav.classList.add("one");
+        } else {
+            nav.classList.remove("one");
+        }
+    });
+</script>
+
+
+
+
+
+
+<div class="slider">
+    <div class="slide active" style="background-image: url('./image/slider.jpeg');">
+        <div class="overlay"></div>
+        <div class="content">
+            <span  data-aos="fade-up" data-aos-duration="3000" class="top-text">WELCOME! START GROWING YOUR BUSINESS TODAY</span>
+            <h1  data-aos="fade-up" data-aos-duration="3000" >Impressive Solutions<br> Crafted for Your Goal</h1>
+            <p  data-aos="fade-up" data-aos-duration="3000" >Porttitor ornare fermentum aliquam pharetra facilisis gravida risus<br> suscipit dui feugiat fusce conubia ridiculus tristique parturient</p>
+            <button  data-aos="fade-up" data-aos-duration="3000" class="btn">Get Consultant</button>
+        </div>
+
+        <div class="arrow left" onclick="prevSlide()">&#10094;</div>
+        <div class="arrow right" onclick="nextSlide()">&#10095;</div>
+    </div>
+
+   
+    <div class="slide" style="background-image: url('./image/slider1.jpeg');">
+        <div class="overlay"></div>
+        <div class="content">
+            <span class="top-text">OUR EXPERT TEAM</span>
+            <h1>We Build Smart Digital<br> Business Strategies</h1>
+            <p>Donec feugiat posuere justo volutpat luctus mollis bibendum risus sem viverra lorem</p>
+            <button class="btn">Learn More</button>
+        </div>
+
+        <div class="arrow left" onclick="prevSlide()">&#10094;</div>
+        <div class="arrow right" onclick="nextSlide()">&#10095;</div>
+    </div>
+</div>
+
+<script>
+    let slideIndex = 0;
+const slides = document.querySelectorAll(".slide");
+
+function showSlide(index) {
+    slides.forEach(slide => slide.classList.remove("active"));
+    slides[index].classList.add("active");
+}
+
+function nextSlide() {
+    slideIndex = (slideIndex + 1) % slides.length;
+    showSlide(slideIndex);
+}
+
+function prevSlide() {
+    slideIndex = (slideIndex - 1 + slides.length) % slides.length;
+    showSlide(slideIndex);
+}
+
+showSlide(slideIndex);
+</script>
+
+
+
+
+
+
+<section class="as">
+      
+  <div class="as2">
+
+  <div class="as3">
+    <div class="as4">
+<img src="./image/box.png" alt="">
+</div>
+<div class="as5">
+<img src="./image/star.png" alt="">
+</div>
+  </div>
+   
+    <div class="about-left">
+      <div class="experience-box">
+        <h2>25+</h2>
+        <p>Year of experience</p>
+      </div>
+
+      <img src="./image/image.jpeg" class="main-img" alt="About Image">
+
+      <img src="./image/image1.jpeg" class="small-img" alt="Team Image">
+    </div>
+
+  
+    <div class="about-right">
+      <h4 class="small-title">MORE ABOUT US</h4>
+      <h1 class="big-title">
+        Empowering You to Feel <br>
+        Your Best Every Day
+      </h1>
+
+      <p class="about-text">
+        Porttitor ornare fermentum aliquam pharetra ut facilisis gravida risus<br> suscipit. 
+        Dui feugiat fusce conubia ridiculus tristique parturient natoque<br> vulputate risu.
+      </p>
+
+      
+      <ul class="about-list">
+        <li><i class="fa-solid fa-check"></i> 24/7 Call Services Available</li>
+        <li><i class="fa-solid fa-check"></i> Great Skilled Consultant</li>
+        <li><i class="fa-solid fa-check"></i> Expert Team Members</li>
+      </ul>
+
+     
+      <div class="about-contact">
+        <div class="call-icon">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <div class="call">
+          <p>Call us anytime</p>
+          <h3>+256 56778.5678</h3>
+        </div>
+      </div>
+        <div class="signature">
+      <img src="./image/text.png" >
+    </div>
+  </div>
+
+
+</section>
+
+
+
+
+<div class="aa">
+  <h1> Service</h1>
+  <p>Our Service</p>
+  <h3>High Quality Services</h3>
+</div>
+
+
+
+<div class="bb">
+  <div class="card">
+    <div class="ba">
+ <div class="img">
+  <img src="./image/icon.png">
+ </div>
+<div class="text2">
+  <h2>Business Goal</h2>
+  <p>Sagitis himos pulvinar morb socis laoreet posuere enim non auctor etiam pretium libero.</p>
+  
+
+</div>
+   </div>
+   <div class="read">
+    <div class="ico">
+<i class="fa-solid fa-arrow-right-long"></i>
+
+    </div>
+   <p>Read More</p>
+
+   </div>
+
+    </div>
+
+
+
+
+  <div class="card1">
+    <div class="ba">
+ <div class="img">
+  <img src="./image/icon.png">
+ </div>
+<div class="text2">
+  <h2>Business Planing</h2>
+  <p>Sagitis himos pulvinar morb socis laoreet posuere enim non auctor etiam pretium libero.</p>
+  
+
+</div>
+   </div>
+   <div class="read1">
+    <div class="ico1">
+<i class="fa-solid fa-arrow-right-long"></i>
+
+    </div>
+   <p>Read More</p>
+
+   </div>
+
+    </div>
+
+
+
+
+
+
+      <div class="card">
+    <div class="ba">
+ <div class="img">
+  <img src="./image/icon1.png">
+ </div>
+<div class="text2">
+  <h2>Proces Development</h2>
+  <p>Sagitis himos pulvinar morb socis laoreet posuere enim non auctor etiam pretium libero.</p>
+  
+
+</div>
+   </div>
+   <div class="read">
+    <div class="ico">
+<i class="fa-solid fa-arrow-right-long"></i>
+
+    </div>
+   <p>Read More</p>
+
+   </div>
+
+    </div>
+
+
+  </div>
+
+
+<div class="cc">
+  <h1>Let’s discuss about how we can help<br>
+make your business better</h1>
+<button>Lets Work Together</button>
+
+</div>
+
+
+
+
+
+<div class="e1">
+  <div class="e2">
+    
+    <div class="e3">
+      <div class="e4">
+        <h2>JUST A CONSULTANCY</h2>
+      </div>
+
+      <h1>We know how to manage<br>business globally</h1>
+
+      <div class="e5">
+        <img src="./image/icon2.png" alt="" class="e6">
+        <div>
+          <h3>Best Business Consulting</h3>
+          <p>Fusce condimentum mattis placerat odio donec lacus porta torquent, mauris gravida rutrum</p>
+        </div>
+      </div>
+
+      <div class="e7">
+        <img src="./image/icon3.png" alt="" class="e8">
+        <div>
+          <h3>24/7 Customer Support</h3>
+          <p>Fusce condimentum mattis placerat odio donec lacus porta torquent, mauris gravida rutrum</p>
+        </div>
+      </div>
+
+      <div class="e9">
+        <button class="e10">Contact Us</button>
+        <button class="e11">
+          <a href="https://youtu.be/vbGoS2UWLIc"><i class="fas fa-play"></i></a>
+        </button>
+      </div>
+    </div>
+
+    <div class="e12">
+      <img src="./image/image2.jpeg" class="e13">
+      <img src="./image/image3.jpeg" class="e14">
+    </div>
+
+
+  </div>
+</div>
+
+
+
+
+    <div class="ZZZ1">
+  <div class="stat-box">
+    <div class="icon-circle">
+      <img src="./image/icon4.jpeg">
+    </div>
+    <div  class="ZZ2">
+    <h2 class="count" >199</h2><span class="plus">+</span>
+    <p>SUCCESSFUL PROJECTS</p>
+    </div>
+  </div>
+
+  <div class="stat-box">
+    <div class="icon-circle">
+      <img src="./image/icon5.jpeg">
+    </div>
+    <div  class="ZZ2">
+    <h2 class="count">300</h2><span class="plus">+</span>
+    <p>MEDIA ACTIVITIES</p>
+    </div>
+  </div>
+
+  <div class="stat-box">
+    <div class="icon-circle">
+      <img src="./image/icon6.jpeg">
+    </div>
+      <div  class="ZZ2">
+    <h2 class="count" >699</h2><span class="plus">+</span>
+    <p>SKILLED EXPERTS</p>
+    </div>
+  </div>
+
+  <div class="stat-box">
+    <div class="icon-circle">
+      <img src="./image/icon7.jpeg">
+    </div>
+       <div  class="ZZ2">
+    <h2 class="count" >120</h2><span class="plus">+</span>
+    <p>HAPPY CLIENTS</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="g">
+    <p class="g0">POPULAR PROJECTS</p>
+    <h1 class="g1">Projects Our Completed Projects</h1>
+
+    <div class="g2">
+        <div class="g3">
+            <img src="./image/image9.jpeg" alt="">
+            <div class="g4">
+                <h3>Business Growth</h3>
+                <p>Business Strategy</p>
+            </div>
+        </div>
+
+        <div class="g3">
+            <img src="./image/image10.jpeg" alt="">
+            <div class="g4">
+                <h3>Startup Solution</h3>
+                <p>Business Strategy</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="g5">
+        <p>OUR TRUSTED CLIENTS</p>
+        <div class="g6">
+            <img src="./image/image4.jpeg">
+            <img src="./image/image5.jpeg">
+            <img src="./image/image6.jpeg">
+            <img src="./image/imade7.jpeg">
+            <img src="./image/image8.jpeg">
+            <img src="./image/image4.jpeg">
+        </div>
+    </div>
+</div>
+
+
+
+
+
+<div class="aa">
+  <h1> Members</h1>
+  <p>Expert Members</p>
+  <h3>Professionals Team</h3>
+</div>
+
+
+
+
+
+
+<section class="h">
+
+  <div class="h1">
+    <div class="imgbox">
+      <img src="./image/man.jpeg">
+      <div class="plus1">
+        +
+        <div class="icons2">
+         <span><i class="fa-brands fa-facebook-f"></i></span>
+         <span> <i class="fa-brands fa-instagram"></i></span>
+         <span> <i class="fa-brands fa-youtube"></i> </span>
+        </div>
+      </div>
+    </div>
+    <h3>Beckett Hayden</h3>
+    <p>Deputy Manager</p>
+  </div>
+
+  <div class=" h1">
+    <div class="imgbox">
+      <img src="./image/man1.jpeg">
+      <div class="plus1">
+        +
+        <div class="icons2">
+ <span><i class="fa-brands fa-facebook-f"></i></span>
+         <span> <i class="fa-brands fa-instagram"></i></span>
+         <span> <i class="fa-brands fa-youtube"></i> </span>
+        </div>
+      </div>
+    </div>
+    <h3>Julian Wyat</h3>
+    <p>Finance Manager</p>
+  </div>
+
+  <div class="h1">
+    <div class="imgbox">
+      <img src="./image/man3.jpeg">
+      <div class="plus1">
+        +
+        <div class="icons2">
+ <span><i class="fa-brands fa-facebook-f"></i></span>
+         <span> <i class="fa-brands fa-instagram"></i></span>
+         <span> <i class="fa-brands fa-youtube"></i> </span>
+        </div>
+      </div>
+    </div>
+    <h3>Archer Graham</h3>
+    <p>Founder</p>
+  </div>
+
+   <div class="h1">
+    <div class="imgbox">
+      <img src="./image/man4.jpeg">
+      <div class="plus1">
+        +
+        <div class="icons2">
+ <span><i class="fa-brands fa-facebook-f"></i></span>
+         <span> <i class="fa-brands fa-instagram"></i></span>
+         <span> <i class="fa-brands fa-youtube"></i> </span>
+        </div>
+      </div>
+    </div>
+    <h3>Archer Graham</h3>
+    <p>Founder</p>
+  </div>
+
+</section>
+
+
+
+
+
+
+<div class="aa1">
+  <h1> Review</h1>
+  <p>Our Testimonial</p>
+  <h3>Our Client Reviews</h3>
+</div>
+
+
+
+
+
+  <div class="J">
+    <div class="j1">
+        <img src="./image/man5.jpeg" alt="Client Photo">
+    </div>
+
+    <div class="j2">
+        <p>
+            I can't recommend The Gourmet Haven enough. It's a place for special occasions, date nights,
+            or whenever you're in the mood for a culinary adventure. The combination of exceptional.
+        </p>
+
+        <h3>William Henry</h3>
+        <h4>Designer at <span>Vertex Agency</span></h4>
+    </div>
+</div>
+
+
+
+
+
+
+  <section class="k">
+
+  <div class="k1">
+    <div class="aa2">
+  <h1> Hellow</h1>
+  <p>Make An Appointment</p>
+  <h3>Request a free quote</h3>
+</div>
+
+    <form class="form">
+
+      <div class="k2">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+      </div>
+
+      <input class="k3" type="text" placeholder="Your Subject" >
+
+<input class="k4" type="text" placeholder="Your Subject" >
+
+      <button class="btn">Submit Message</button>
+
+    </form>
+  </div>
+
+  <div class="k5">
+    <img src="./image/man6.jpeg" alt="">
+  </div>
+
+</section>
+
+
+
+
+<div class="aa3">
+  <h1>Blog</h1>
+  <p>Blog & News</p>
+  <h3>Recent blog post</h3>
+</div>
+
+
+
+
+<div class="l">
+  <div class="l1">
+    <p>Business Solution /by David Dolean</p>
+    <h2>Building a Brand That form Market Leaders</h2>
+    <div class="l2"></div>
+    <div class="l3">
+      <img src="./image/man7.jpeg">
+
+    </div>
+
+  </div>
+
+
+
+
+
+   <div class="l1">
+    <p>Business Solution /by David Dolean</p>
+    <h2>Building a Brand That form Market Leaders</h2>
+    <div class="l2"></div>
+    <div class="l3">
+      <img src="./image/man9.jpeg">
+
+    </div>
+
+  </div>
+
+
+
+
+   <div class="l1">
+    <p>Business Solution /by David Dolean</p>
+    <h2>Building a Brand That form Market Leaders</h2>
+    <div class="l2"></div>
+    <div class="l3">
+      <img src="./image/man8.jpeg">
+
+    </div>
+
+  </div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="lll">
+  <div class="y12">
+<div class="y">
+    <div class="y1">
+        <img src="./image/bbb img.png">
+    </div>
+
+    <div class="y2">
+        <h2>Contact Us</h2>
+        <div class="y3"></div>
+
+        <div class="y4">
+            <div class="y5">
+                <span><i class="fa-solid fa-phone"></i></span>
+            </div>
+             <div class="y9">
+                <p>Call Us 24/7</p>
+                <h3>(+256) 2145.2156</h3>
+            </div>
+        </div>
+
+        <div class="y4">
+            <div class="y5">
+                <span><i class="fa-solid fa-envelope"></i></span>
+            </div>
+        <div class="y9">
+                <p>Work with us</p>
+                <h3>info@invena.com</h3>
+            </div>
+        </div>
+
+        <div class="y4">
+            <div class="y5">
+                <span><i class="fa-solid fa-location-dot"></i></span>
+            </div>
+            <div class="y9">
+                <p>Our Location</p>
+                <h3>125 TownUnited State</h3>
+            </div>
+        </div>
+</div>
+    </div>
+  </div>
+
+
+
+<div class="z">
+    <div class="z1">
+
+        <div class="z2">
+            <h2>Opening Hours</h2>
+            <div class="z3"></div>
+
+            <div class="z4">
+                <span>Week Days</span>
+                <span>09.00 - 24.00</span>
+            </div>
+
+            <div class="z4">
+                <span>Saturday</span>
+                <span>08.00 - 03.00</span>
+            </div>
+
+            <div class="z4">
+                <span>Sunday</span>
+                <span>Day Off</span>
+            </div>
+
+            <button>Contact Us</button>
+        </div>
+
+        <div class="z5">
+            <div class="z6">
+                <h3>Quick Links</h3>
+                <div class="z3"></div>
+                <ul>
+                    <li><i class="fa-solid fa-arrow-right"></i> Forum Support</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> Help & FAQ</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> Contact Us</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> Pricing & Plans</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> Cookie Policy</li>
+                </ul>
+            </div>
+
+            <div class="z6">
+                <h3>&nbsp;</h3><br><br>
+                <ul>
+                    <li><i class="fa-solid fa-arrow-right"></i> About Us</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> My Account</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> Our Company</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> Service</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="z7">
+            <h3>Get Updates</h3>
+            <div class="z3"></div>
+            <p>Sign up for our latest news & articles. We won’t give you spam mails.</p>
+
+            <div class="z8">
+                <input type="email" placeholder="Enter Email Address">
+                <button>➤</button>
+            </div>
+
+            <small>Note: We do not publish your email</small>
+        </div>
+
+    </div>
+</div>
+</div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/solid.min.js" integrity="sha512-JqavQXK1jFoFcjU3kIvom9jdj3R76Ar8+ZcWezTLONsfi5Y3yibIqq0FyqP4R//K/G3ow84fIH0wBXKWpJf2EQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+</body>
+</html>
